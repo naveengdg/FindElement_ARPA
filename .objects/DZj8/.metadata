@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Home  Rajalakshmi Engineering College (REC)",
+  "Type": "App",
+  "Id": "DZj8vUxmnEmZvdQQbYL_JA",
+  "Reference": "m-xZLjvasEqJT-qyENogjQ/DZj8vUxmnEmZvdQQbYL_JA",
+  "Created": "2025-08-18T07:58:45.1452899Z",
+  "Updated": "2025-08-18T07:58:45.1452899Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

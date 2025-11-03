@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Dashboard",
+  "Type": "Screen",
+  "Id": "0sPenZGcZUiqTV4_fYBzVA",
+  "Reference": "m-xZLjvasEqJT-qyENogjQ/0sPenZGcZUiqTV4_fYBzVA",
+  "ParentRef": "m-xZLjvasEqJT-qyENogjQ/CeQXRSkHoU-0TKzmlvACDw",
+  "Created": "2025-08-18T07:48:38.656426Z",
+  "Updated": "2025-08-18T07:48:38.656426Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
